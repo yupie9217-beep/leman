@@ -1,0 +1,12 @@
+node_modules/
+uploads/
+*.log
+.env
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+dist/
+build/
